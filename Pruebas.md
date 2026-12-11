@@ -2,7 +2,7 @@
 
 ## Pruebas del backend
 
-Se realizaron pruebas automatizadas con Django REST Framework.
+Para comprobar que el backend funcionara correctamente ejecuté las pruebas de Django. También utilicé Postman y Newman para probar los endpoints. El informe final registró 15 pruebas aprobadas y ninguna fallida.
 
 ## Pruebas de API
 

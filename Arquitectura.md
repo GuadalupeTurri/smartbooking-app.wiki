@@ -2,7 +2,7 @@
 
 ## Estructura general
 
-SmartBooking utiliza una arquitectura cliente-servidor.
+Para desarrollar SmartBooking trabajé con una aplicación Android en Java y un backend en Django. La aplicación se comunica con el servidor mediante una API REST.
 
 - **Aplicación móvil:** desarrollada en Java con Android Studio.
 - **Backend:** desarrollado con Django REST Framework.
